@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+*.db
+data/core/kb_embeddings.json
+logs/
+.pytest_cache/
+.ipynb_checkpoints/
